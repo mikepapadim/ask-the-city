@@ -1,0 +1,10 @@
+{
+  "catalogs": {},
+  "aliases": {
+    "city": {
+      "script-ref": "AskTheCity.java",
+      "description": "Ask a year of New York taxi trips a question: a language model and a search kernel in Java on the GPU. Quarkus LangChain4j, jitLLM, TornadoVM"
+    }
+  },
+  "templates": {}
+}

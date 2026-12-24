@@ -1,0 +1,21 @@
+# Written after the instructions were final, to see whether they work for other questions too.
+Which areas have the highest fares on Sunday nights? | days=Sunday hours=22-5 show=fare
+Rides from Astoria to LaGuardia before 6 am | from=Astoria to=LaGuardia hours=0-6
+Where did people go on Independence Day? | dates=2025-07-04 side=to
+Trips over 40 dollars from the Upper West Side to JFK | from=Upper_West_Side to=JFK fare=40-
+How long do trips from Harlem to Midtown take on Mondays? | from=Harlem to=Midtown days=Monday show=minutes
+Cash rides in Queens in February | from=Queens months=February paid=cash
+Tips on trips to Newark | to=Newark show=tipPercent
+Where can I find a taxi in Brooklyn at 4 am? | from=Brooklyn hours=4-5
+Trips of at least 3 passengers to Times Square on Saturday evening | to=Times_Square people=3- days=Saturday hours=18-23
+How far do people travel from the airports? | from=airports show=miles
+Slowest traffic in Chinatown | from=Chinatown show=speed
+Rides of 10 to 20 minutes from Gramercy | from=Gramercy minutes=10-20
+Trips to Red Hook in September and October | to=Red_Hook months=September,October
+Christmas Eve after 8 pm | dates=2025-12-24 hours=20-24
+Trips with tips over 10 dollars from the Financial District | from=Financial_District tip=10-
+Where do trips from Central Park end on weekends? | from=Central_Park days=weekends side=to
+Morning trips from the Upper East Side to Midtown on weekdays | from=Upper_East_Side to=Midtown days=weekdays hours=6-11
+Price per mile in Staten Island | from=Staten_Island show=farePerMile
+Taxi rides on Tuesday and Wednesday afternoon | days=Tuesday,Wednesday hours=12-18
+How many people ride alone at night? | people=1-1 hours=22-5
