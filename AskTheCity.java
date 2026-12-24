@@ -1,0 +1,40 @@
+///usr/bin/env -S -u TORNADOVM_HOME jbang "$0" "$@" ; exit $?
+//JAVA 25+
+//DESCRIPTION Ask a year of New York taxi trips a question: a language model and a search kernel in Java on the GPU. Quarkus LangChain4j, jitLLM, TornadoVM
+//DEPS io.quarkus:quarkus-bom:4.0.1@pom
+//DEPS io.quarkus:quarkus-rest-jackson
+//DEPS io.quarkus:quarkus-websockets-next
+//DEPS io.github.beehive-lab:tornado-api:8.3.1-jdk22plus
+//DEPS io.github.beehive-lab:tornado-runtime:8.3.1-jdk22plus
+//DEPS io.github.beehive-lab:tornado-drivers-cuda:8.3.1-jdk22plus
+//DEPS io.github.beehive-lab:tornado-drivers-metal:8.3.1-jdk22plus
+//DEPS io.github.beehive-lab:tornado-cublas:8.3.1-jdk22plus
+//DEPS io.github.beehive-lab:tornado-cudnn:8.3.1-jdk22plus
+//DEPS io.github.beehive-lab:tornado-mlx:8.3.1-jdk22plus
+//DEPS io.quarkiverse.langchain4j:quarkus-langchain4j-jitllm:2.0.0
+//DEPS io.github.beehive-lab:jitllm:3.3.0-jdk22plus
+//DEPS dev.hardwood:hardwood-core:1.1.0.Final
+//DEPS com.github.luben:zstd-jni:1.5.7-6
+//SOURCES src/main/java/demo/city/Answer.java
+//SOURCES src/main/java/demo/city/City.java
+//SOURCES src/main/java/demo/city/CityApi.java
+//SOURCES src/main/java/demo/city/CitySocket.java
+//SOURCES src/main/java/demo/city/Filter.java
+//SOURCES src/main/java/demo/city/Guide.java
+//SOURCES src/main/java/demo/city/Main.java
+//SOURCES src/main/java/demo/city/Search.java
+//SOURCES src/main/java/demo/city/Start.java
+//SOURCES src/main/java/demo/city/Translator.java
+//SOURCES src/main/java/demo/city/Trips.java
+//SOURCES src/main/java/demo/city/Wish.java
+//SOURCES src/main/java/demo/city/Zones.java
+//FILES META-INF/resources/app.js=src/main/resources/META-INF/resources/app.js
+//FILES META-INF/resources/index.html=src/main/resources/META-INF/resources/index.html
+//FILES META-INF/resources/style.css=src/main/resources/META-INF/resources/style.css
+//FILES META-INF/resources/zones.json=src/main/resources/META-INF/resources/zones.json
+//FILES application.properties=src/main/resources/application.properties
+//FILES code/Search.java=src/main/java/demo/city/Search.java
+//FILES code/Translator.java=src/main/java/demo/city/Translator.java
+//FILES code/Wish.java=src/main/java/demo/city/Wish.java
+//COMPILE_OPTIONS -parameters
+//RUNTIME_OPTIONS --enable-native-access=ALL-UNNAMED --add-modules jdk.incubator.vector -XX:MaxDirectMemorySize=16g

@@ -1,0 +1,51 @@
+# A question, then what the filter has to be. Parts that are not listed must not be there. show=trips and side=from may be left out.
+Where do people go on Friday nights? | hours=22-5 days=Friday side=to
+Who tips best on the way to JFK? | to=JFK show=tipPercent
+How fast are taxis in Midtown at rush hour? | from=Midtown hours=16-19 days=weekdays? show=speed
+Long rides from Brooklyn paid in cash | from=Brooklyn miles=10- paid=cash
+Trips from the airports to Manhattan after 10 pm | from=airports to=Manhattan hours=22-24
+Where do taxis start on New Year's Eve? | dates=2025-12-31
+Cheap trips, under 10 dollars, in Harlem | from=Harlem fare=-10
+How much does a ride from LaGuardia to Times Square cost? | from=LaGuardia to=Times_Square show=fare
+Short rides on weekends | miles=-1 days=weekends
+Trips with a tip above 30 percent | tipPercent=30-
+Where do groups of five or more go? | people=5- side=to
+Early morning trips to Newark Airport | to=Newark hours=5-9~
+Which neighborhoods pay in cash the most? | paid=cash
+Sunday mornings on the Upper East Side | from=Upper_East_Side hours=6-11 days=Sunday
+How long does it take from Wall Street to JFK? | from=Wall_Street to=JFK show=minutes
+Trips in December that cost more than 100 dollars | months=December fare=100-
+Average fare for trips from Queens | from=Queens show=fare
+What does a mile cost at night? | hours=22-5 show=farePerMile
+Trips from Williamsburg to the East Village | from=Williamsburg to=East_Village
+Trips longer than an hour | minutes=60-
+Where are people picked up at 3 am on Saturdays? | hours=3-4 days=Saturday
+Taxi trips on Christmas Day | dates=2025-12-25
+How far do people ride from Penn Station? | from=Penn_Station show=miles
+Rides that end at Yankee Stadium | to=Yankee_Stadium side=to
+Summer trips to Coney Island in July and August | to=Coney_Island months=July,August side=to~
+Monday morning traffic speed in the Financial District | from=Financial_District hours=6-11 days=Monday show=speed
+Trips to the Bronx with tips over 20 dollars | to=Bronx tip=20- side=to~
+Lunch time trips in Midtown on weekdays | from=Midtown hours=11-14~ days=weekdays
+Halloween night | dates=2025-10-31 hours=18-24~
+Trips between 2 and 5 miles from SoHo | from=SoHo miles=2-5
+Where do people go from JFK? | from=JFK side=to
+Card payments in Staten Island | from=Staten_Island paid=card
+The slowest places on Thursday afternoons | days=Thursday hours=12-18~ show=speed
+Who gives the biggest tips on Valentine's Day? | dates=2026-02-14 show=tipPercent
+Trips with one passenger from Chelsea | from=Chelsea people=1-1
+Trips from Central Park to the Upper West Side on Sundays in May | from=Central_Park to=Upper_West_Side days=Sunday months=May
+All trips in 2026 to LaGuardia | to=LaGuardia dates=2026-01-01/2026-06-30 side=to~
+Most expensive pickups | show=fare
+Where do airport trips end? | from=airports side=to
+Rides under 5 minutes | minutes=-5
+Night trips from Brooklyn to Manhattan | from=Brooklyn to=Manhattan hours=22-5
+How many trips go to Broadway in the evening? | to=Broadway hours=18-23 side=to~
+Tips in Tribeca | from=Tribeca show=tipPercent
+Trips over 20 miles paid by card on weekends | miles=20- paid=card days=weekends
+Thanksgiving Day 2025 | dates=2025-11-27
+Commuters from Grand Central between 7 and 10 in the morning | from=Grand_Central hours=7-10 days=weekdays?
+Trips from Queens to Queens | from=Queens to=Queens
+Trips in the first week of January | dates=2026-01-01/2026-01-07
+Where do people start when they go to Columbia, in Morningside Heights? | to=Morningside_Heights
+Average trip length on Tuesdays | days=Tuesday show=miles

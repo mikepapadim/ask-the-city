@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ask the City</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="map" aria-label="Map of New York; higher and brighter areas have more of what you asked for"></canvas>
+<div id="labels" aria-hidden="true"></div>
+<header>
+  <h1>Ask the City</h1>
+  <p id="scan"><b id="looked">0</b> taxi trips <span id="time"></span></p>
+</header>
+<section id="answer" aria-live="polite">
+  <p id="asked"></p>
+  <p id="words">New York by taxi, a whole year of it. Ask anything.</p>
+  <div id="chips"></div>
+</section>
+<aside id="side">
+  <h2 id="what">number of trips</h2>
+  <p id="overall"></p>
+  <ol id="best"></ol>
+  <h2>When</h2>
+  <canvas id="week" width="288" height="98" aria-label="Trips by hour, Monday to Sunday"></canvas>
+  <p id="hour">midnight to midnight, Monday to Sunday</p>
+</aside>
+<form id="ask">
+  <input id="question" type="text" maxlength="300" autocomplete="off" aria-label="Your question" placeholder="Where do people go on Friday nights?">
+  <button id="go">Ask</button>
+</form>
+<div id="ideas"></div>
+<div id="server"><b id="server-name">Quarkus</b><span id="server-facts">connecting</span><span class="gap"></span>
+  <button id="all">Whole year</button><button id="show" aria-pressed="false">Show the code</button><button id="about" aria-pressed="false">Sources</button></div>
+<div class="code" id="panel" hidden>
+  <div class="tabs" role="tablist"><button role="tab" data-tab="search" aria-selected="true">Searching, on the GPU</button><button role="tab" data-tab="translator" aria-selected="false">Understanding</button><button role="tab" data-tab="wish" aria-selected="false">From words to bits</button></div>
+  <pre id="code" tabindex="0"></pre>
+</div>
+<div id="sources" hidden>Trips and zones: <a href="https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page">NYC Taxi and Limousine Commission</a>, yellow taxis, July 2025 to June 2026. The commission did not make this page and does not vouch for the numbers. Language model: <a href="https://huggingface.co/Qwen/Qwen3-4B">Qwen3 4B</a>, Apache License 2.0. The tips are those of card payments: nobody records tips in cash. The model turns words into a filter and a result into words; every number comes from the search. Your questions stay on this computer.</div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
